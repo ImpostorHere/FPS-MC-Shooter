@@ -108,6 +108,8 @@ public class PlayerGunAction : MonoBehaviour
 
         weaponEventBroadcaster.OnReloadDone -= ReloadDoneHandler;
         weaponEventBroadcaster.OnReloadDone += ReloadDoneHandler;
+
+        UIManager.Instance.UpdateAmmoIndicator(currentAmmo, UsedWeaponConfig.maxAmmo);
     }
 
     bool IsEligibleToReload()
